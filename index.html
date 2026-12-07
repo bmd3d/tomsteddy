@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+  <head><meta name="robots" content="noindex, nofollow">
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Toms Teddy (Entwurfsfassung)</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/tomsteddy/favicon.ico"/></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script type="text/x-tt-locked" data-src="/tomsteddy/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js"></script><script type="text/x-tt-locked" data-src="/tomsteddy/_expo/static/js/web/__common-938bc61b619d956529d068837525e880.js"></script><script type="text/x-tt-locked" data-src="/tomsteddy/_expo/static/js/web/entry-6535e8e322f5eb1771e5be026825b216.js"></script>
+<div id="tt-gate" data-tt-gate style="position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;background:#FBF6EC;font-family:system-ui,-apple-system,sans-serif;color:#4A3426">
+<form id="tt-gate-form" style="max-width:22rem;width:calc(100% - 3rem);padding:1.5rem;border:2px solid #4A3426;border-radius:12px;background:#fff">
+<h1 style="margin:0 0 .5rem;font-size:1.4rem">Toms Teddy</h1>
+<p style="margin:0 0 1rem;line-height:1.4">Diese Vorschau ist passwortgeschützt.</p>
+<label for="tt-gate-pw" style="display:block;margin-bottom:.35rem;font-weight:600">Passwort</label>
+<input id="tt-gate-pw" type="password" autocomplete="current-password" required style="width:100%;box-sizing:border-box;padding:.6rem;font-size:1rem;border:2px solid #4A3426;border-radius:8px">
+<p id="tt-gate-error" role="alert" style="min-height:1.2em;margin:.5rem 0;color:#A23B2A"></p>
+<button type="submit" style="padding:.6rem 1.2rem;font-size:1rem;font-weight:600;border:2px solid #4A3426;border-radius:8px;background:#F2C14E;color:#4A3426;cursor:pointer">Öffnen</button>
+</form></div>
+<script data-tt-gate>(function(){
+var form=document.getElementById('tt-gate-form'),pw=document.getElementById('tt-gate-pw'),err=document.getElementById('tt-gate-error');
+function hex(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')}
+function open(){var g=document.getElementById('tt-gate');if(g)g.remove();
+document.querySelectorAll('script[type="text/x-tt-locked"]').forEach(function(s){var n=document.createElement('script');n.src=s.getAttribute('data-src');n.async=false;document.body.appendChild(n)})}
+form.addEventListener('submit',function(e){e.preventDefault();
+if(!window.crypto||!crypto.subtle){err.textContent='Dieser Browser kann die Vorschau nicht öffnen.';return}
+crypto.subtle.digest('SHA-256',new TextEncoder().encode('tomsteddy:'+pw.value.trim().normalize('NFC'))).then(function(d){
+if(hex(d)==='77ec0932ed8878c8a1b99dfaa932034b567a4ed77fd11c9de256bd04a5bec73a'){open()}else{err.textContent='Das Passwort stimmt nicht.';pw.select()}})});
+pw.focus()})();</script></body>
+</html>
